@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Smart Monitor Zoom",
-  "version": "1.1",
-  "description": "基于物理显示器自动分配网页缩放比例，支持自定义配置",
+  "version": "1.2",
+  "description": "根据物理显示器自动切换 150%/80% 缩放比例",
   "permissions": [
     "windows",
     "tabs",
@@ -14,5 +14,11 @@
   },
   "background": {
     "service_worker": "background.js"
-  }
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["popup.html", "popup.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
 }
