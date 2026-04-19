@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Smart Monitor Zoom",
+  "version": "1.1",
+  "description": "基于物理显示器自动分配网页缩放比例，支持自定义配置",
+  "permissions": [
+    "windows",
+    "tabs",
+    "system.display",
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
